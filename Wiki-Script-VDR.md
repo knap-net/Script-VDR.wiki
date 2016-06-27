@@ -5,7 +5,7 @@
 .
 
 ##### Guide on how to use the Script-VDR for Environment Desktop OS Debian Based
-###### Debian 8.5  ~~  Ubuntu 14.04 ~ 16.04  ~  Linux Mint 13 and Later
+###### ~~ OS Debian 8.0 ~ 8.5  ~~  OS Ubuntu 14.04 ~ 16.04  ~~  OS Linux Mint 13 ~ 17
 .
 .
 .
