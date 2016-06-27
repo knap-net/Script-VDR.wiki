@@ -13,10 +13,10 @@
 
 ##### Hardware Recommended for excellent function ...
 ###### Exploiting software and hardware acceleration in vdpau and softhddevice plugins ...
-* CPU: Intel
-* Video Card: Nvidia, Intel
-* Ram: 4GB
-* Supported DVB Digital Devices:
+* CPU: Intel - Amd
+* Video Card: Nvidia, Intel HD
+* Ram DDR: 2GB
+* Supported DVB Digital Devices: DVB-S /S2 ~ DVB-T /T2 ~ DVB-C /C2
 * https://linuxtv.org/wiki/index.php/Hardware_Device_Information
 
 .
