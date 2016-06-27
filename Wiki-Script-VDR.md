@@ -27,7 +27,10 @@
 * Owners Drivers should always be installed or Firmware of the DVB devices if there are no Modules in the Kernel of your distribution OS.
 * To Enable your Video Card must always be put on the Blacklist Nouveau Video Driver or Generic.
 * Install the specific driver for your graphics card (Nvidia-Intel) to enable 2D and 3D acceleration software as well as transparency effects in your OS.
-##
+.
+.
+.
+##### Image
 .
 .
 .
