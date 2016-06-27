@@ -30,7 +30,10 @@
 .
 .
 .
-
+![test](https://github.com/knap-net/Script-VDR/blob/master/img/Script-VDR_1.png)
+.
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_1.png)
+.
 [IMG_1](https://www.dropbox.com/s/cspya5pkh3zcxq8/Script-VDR_1.png)
 .
 [IMG_2](https://www.dropbox.com/s/zlzxwcjjmuzaydk/Script-VDR_2.png)
