@@ -30,10 +30,6 @@
 .
 .
 .
-![test](https://github.com/knap-net/Script-VDR/blob/master/img/Script-VDR_1.png)
-.
-.
-.
 ![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_1.png)
 .
 .
@@ -82,5 +78,24 @@
 .
 .
 .
-
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_13.png)
+.
+.
+.
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_14.png)
+.
+.
+.
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_15.png)
+.
+.
+.
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_16.png)
+.
+.
+.
+![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_17.png)
+.
+.
+.
 
