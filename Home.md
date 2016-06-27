@@ -1,5 +1,5 @@
 ### Welcome to the Script-VDR  Wiki!
-##### Script-VDR streamlines the user of work in linux environment during installation via a graphical interface for Unix Shell
+##### Script-VDR simplifies the user's work on Linux during the installation via a graphical interface with Unix Shell.
 .
 .
 .
