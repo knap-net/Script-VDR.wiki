@@ -31,7 +31,7 @@
 .
 .
 .
-##### Image
+##### Screen Shot
 
 ![test1](https://raw.githubusercontent.com/knap-net/Script-VDR/master/img/Script-VDR_1.png)
 .
