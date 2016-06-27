@@ -1,4 +1,4 @@
-### Welcome to the Script-VDR wiki!
+### Welcome to the Script-VDR  Wiki!
 ##### Script-VDR streamlines the user of work in linux environment during installation via a graphical interface for Unix Shell
 .
 .
